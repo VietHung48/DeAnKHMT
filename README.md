@@ -24,7 +24,7 @@ DeAn_LoRA_PhongCachHoiHoa/
 │   ├── samples/
 │   │   ├── base_0.png ... base_N.png       # Ảnh từ base model gốc
 │   │   └── lora_0.png ... lora_N.png       # Ảnh từ base và LoRA 
-│   └── viisualize/
+│   └── visualize/
 │       ├── loss_curve.png           # Đường cong loss khi train
 │       └── comparison_grid.png      # Grid so sánh base vs LoRA
 ```
