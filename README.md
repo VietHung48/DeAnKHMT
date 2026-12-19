@@ -28,4 +28,4 @@ DeAn_LoRA_PhongCachHoiHoa/
 │       ├── loss_curve.png           # Đường cong loss khi train
 │       └── comparison_grid.png      # Grid so sánh base vs LoRA
 ```
-# Link Kaggle: https://www.kaggle.com/code/hungvi48/lora-train
+Link Kaggle: https://www.kaggle.com/code/hungvi48/lora-train
