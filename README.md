@@ -3,7 +3,7 @@
 ```
 DeAn_LoRA_PhongCachHoiHoa/
 │
-├── Báo cáo         # Báo cáo chính — văn bản, không kèm code thô
+├── Báo cáo         
 │
 ├── dataset/
 │   ├── image/                     # 9 tác phẩm tự sáng tác 
